@@ -6,6 +6,8 @@ project:
 website:
   title: "Dr. Adrija Roy"
   search: false
+  site-url: https://dradrijaroy.github.io
+  open-graph: true
   navbar:
     left:
       - {href: index.qmd, text: Home}
