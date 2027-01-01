@@ -30,3 +30,7 @@ def test_latest_returns_newest_three_and_skips_undated():
 def test_own_name_is_bold_and_only_own_name():
     out = render_publications([{**PUB, "year": 2020}])
     assert "**Roy A**" in out and "**Royce" not in out
+
+def test_print_version_keeps_one_line_item_per_entry():
+    out = render_section("posts", CV, print_=True)
+    assert ":::" not in out and len([l for l in out.splitlines() if l.startswith("- ")]) == len(CV["posts"])

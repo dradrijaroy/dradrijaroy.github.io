@@ -13,11 +13,11 @@ Publications: <https://dradrijaroy.github.io/publications.html>
 
 ## Education
 
-{{< include _generated/education.md >}}
+{{< include _generated/education_pdf.md >}}
 
 ## Positions
 
-{{< include _generated/posts.md >}}
+{{< include _generated/posts_pdf.md >}}
 
 ## Fellowship
 
@@ -33,7 +33,7 @@ Publications: <https://dradrijaroy.github.io/publications.html>
 
 ## Training
 
-{{< include _generated/training.md >}}
+{{< include _generated/training_pdf.md >}}
 
 ## Distinctions
 

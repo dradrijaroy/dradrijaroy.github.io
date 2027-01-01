@@ -23,7 +23,7 @@ DATED = {
 }
 
 
-def render_section(name: str, cv: dict) -> str:
+def render_section(name: str, cv: dict, print_: bool = False) -> str:
     items = cv[name]
     if name == "profile":
         return "\n\n".join(items) + "\n"
@@ -31,6 +31,8 @@ def render_section(name: str, cv: dict) -> str:
         return ", ".join(items) + "\n"
     if name in DATED:
         when, head, rest = DATED[name]
+        if print_:
+            return "".join(f"- **{i[head]}**, {i[when]}. {rest.format(**i)}\n" for i in items)
         return "".join(
             f"::: {{.entry}}\n[{i[when]}]{{.when}}\n\n**{i[head]}**\\\n{rest.format(**i)}\n:::\n\n" for i in items)
     fmt = FORMATS.get(name)
@@ -72,6 +74,8 @@ def main() -> None:
     for name in cv:
         if name != "areas":
             (out / f"{name}.md").write_text(render_section(name, cv), encoding="utf-8")
+        if name in DATED:
+            (out / f"{name}_pdf.md").write_text(render_section(name, cv, print_=True), encoding="utf-8")
     (out / "hero.md").write_text(render_hero(cv), encoding="utf-8")
     (out / "research_areas.md").write_text(render_areas(cv), encoding="utf-8")
     pubs = yaml.safe_load((ROOT / "data" / "publications.yml").read_text(encoding="utf-8"))
