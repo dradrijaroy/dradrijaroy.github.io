@@ -1,5 +1,11 @@
 ---
 title: "Publications"
+description-meta: "Selected publications of Dr. Adrija Roy, by year."
+page-layout: article
 ---
 
+This list is still being completed. See [Google Scholar](https://scholar.google.com/citations?user=gZdYGaYAAAAJ&hl=en) for more.
+
+::: {.years}
 {{< include _generated/publications.md >}}
+:::

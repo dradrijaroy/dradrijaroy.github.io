@@ -1,16 +1,10 @@
 ---
 title: "Research"
+description-meta: "Research areas and projects of Dr. Adrija Roy."
 ---
 
-## PhD research
+## Doctoral research
 
 Digital Public Health Interventions: Navigating Implementation Challenges in Underserved Areas of Andhra Pradesh (SCTIMST, 2022 to present).
 
-## Fellowship
-
-{{< include _generated/fellowship.md >}}
-
-## Projects
-
-{{< include _generated/projects.md >}}
-
+{{< include _generated/research_areas.md >}}

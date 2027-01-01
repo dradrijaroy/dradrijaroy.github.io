@@ -43,16 +43,20 @@ distinctions:
   - Resource person for national and international workshops
 fellowship:
   - {name: "Health Policy and Systems Research India Fellowship", place: "Health Systems Transformation Platform (HSTP)", years: "2023 to 2026", focus: "Digital Health in Tribal India: Understanding the Operational Dynamics, Challenges, and Adaptations of the Poshan Tracker for Childhood Malnutrition in ITDA Rampachodavaram, Andhra Pradesh"}
+areas:
+  - {key: digital, title: "Digital health in practice", summary: "How digital tools are used, and where they struggle, among health workers and underserved communities."}
+  - {key: hta, title: "Health technology assessment and financing", summary: "Economic evaluation, cost studies and financial protection."}
+  - {key: community, title: "Disease and community health", summary: "Disease registries and community-based studies."}
 projects:
-  - {title: "Digital Health in Tribal India: Poshan Tracker implementation study", role: "HPSR Fellow", funder: "HSTP", status: "Ongoing"}
-  - {title: "Bridging the Digital Divide: digital health literacy of ASHAs, AWWs and ANMs in Telangana", role: "Faculty Guide (ICMR-STS)", funder: "ICMR / DHR", status: "Report stage"}
-  - {title: "Screen time, body image and eating behaviours among medical students in Telangana", role: "Faculty Guide (ICMR-STS)", funder: "ICMR / DHR", status: "Completed"}
-  - {title: "PMBJP financial risk protection study", role: "Research Officer", funder: "Department of Health Research", status: "Completed"}
-  - {title: "Cost of infertility diagnosis and management, including IVF", role: "Research Officer", funder: "ICMR-NIRRCH", status: "Completed"}
-  - {title: "Health technology assessment of the mobile telemedicine system, Wayanad", role: "Research Officer", funder: "SCTIMST", status: "Completed"}
-  - {title: "Health technology assessment of the COPD control programme (SWAAS)", role: "Research Officer", funder: "SCTIMST", status: "Completed"}
-  - {title: "Pneumococcal conjugate vaccine evaluation", role: "Research Officer", funder: "UTFORSK, DMGtAsia", status: "Completed"}
-  - {title: "National Heart Failure Registry", role: "Scientist B", funder: "SCTIMST", status: "Completed"}
+  - {area: digital, title: "Digital Health in Tribal India: Poshan Tracker implementation study", role: "HPSR Fellow", funder: "HSTP", status: "Ongoing"}
+  - {area: digital, title: "Bridging the Digital Divide: digital health literacy of ASHAs, AWWs and ANMs in Telangana", role: "Faculty Guide (ICMR-STS)", funder: "ICMR / DHR", status: "Report stage"}
+  - {area: community, title: "Screen time, body image and eating behaviours among medical students in Telangana", role: "Faculty Guide (ICMR-STS)", funder: "ICMR / DHR", status: "Completed"}
+  - {area: hta, title: "PMBJP financial risk protection study", role: "Research Officer", funder: "Department of Health Research", status: "Completed"}
+  - {area: hta, title: "Cost of infertility diagnosis and management, including IVF", role: "Research Officer", funder: "ICMR-NIRRCH", status: "Completed"}
+  - {area: digital, title: "Health technology assessment of the mobile telemedicine system, Wayanad", role: "Research Officer", funder: "SCTIMST", status: "Completed"}
+  - {area: hta, title: "Health technology assessment of the COPD control programme (SWAAS)", role: "Research Officer", funder: "SCTIMST", status: "Completed"}
+  - {area: hta, title: "Pneumococcal conjugate vaccine evaluation", role: "Research Officer", funder: "UTFORSK, DMGtAsia", status: "Completed"}
+  - {area: community, title: "National Heart Failure Registry", role: "Scientist B", funder: "SCTIMST", status: "Completed"}
 teaching:
   - {area: "Undergraduate", detail: "Community medicine, epidemiology, biostatistics, public health, research methodology, disease surveillance, epidemiology of non-communicable and infectious diseases"}
   - {area: "Postgraduate", detail: "Epidemiology, biostatistics, research design, dissertation methodology, critical appraisal, infectious disease modelling, health policy, health policy and systems research, digital health policy"}

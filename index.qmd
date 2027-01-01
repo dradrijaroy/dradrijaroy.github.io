@@ -1,20 +1,37 @@
 ---
-title: "Dr. Adrija Roy"
-subtitle: "Assistant Professor, Digital Health, PHFI Institute of Public Health Sciences, Hyderabad"
 pagetitle: "Dr. Adrija Roy"
+title-block-style: none
 description: "Dr. Adrija Roy, Assistant Professor, Digital Health, PHFI Institute of Public Health Sciences, Hyderabad. Research on digital public health, health policy and health systems."
 image: images/photo.jpg
 ---
 
-![](images/photo.jpg){.profile-photo fig-alt="Portrait of Dr. Adrija Roy"}
+{{< include _generated/hero.md >}}
+
+## Current work
+
+::: {.now}
+::: {}
+### PhD research
+Implementation challenges of digital public health interventions in underserved areas of Andhra Pradesh. SCTIMST, 2022 to present.
+:::
+::: {}
+### Fellowship project
+How the Poshan Tracker, an app used to monitor child nutrition, works in ITDA Rampachodavaram. Health Policy and Systems Research India Fellowship.
+:::
+:::
+
+## Recent publications
+
+{{< include _generated/recent.md >}}
+
+[All publications](publications.qmd)
+
+## About
 
 {{< include _generated/profile.md >}}
 
-## Research interests
+### Research interests
 
+::: {.tags}
 {{< include _generated/interests.md >}}
-
-## Contact and profiles
-
-{{< include _generated/links.md >}}
-
+:::

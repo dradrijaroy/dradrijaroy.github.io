@@ -11,7 +11,7 @@ def test_memberships_names_only():
     assert "#" not in render_section("memberships", CV)
 
 def test_posts_newest_first():
-    first = [l for l in render_section("posts", CV).splitlines() if l.startswith("- ")][0]
+    first = render_section("posts", CV).split(":::")[1]
     assert "PHFI" in first
 
 def test_missing_key_raises():

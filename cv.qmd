@@ -4,7 +4,8 @@ title: "Curriculum vitae"
 
 [Download CV (PDF)](Adrija_Roy_CV.pdf){.btn .btn-primary}
 
-Publications: <https://dradrijaroy.github.io/publications.html>
+
+[Education](#education) [Positions](#positions) [Training](#training) [Skills](#skills) [Publications](publications.qmd)
 
 ## Education
 

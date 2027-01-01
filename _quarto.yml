@@ -8,6 +8,8 @@ website:
   search: false
   site-url: https://dradrijaroy.github.io
   open-graph: true
+  page-footer:
+    center: "Dr. Adrija Roy. Last updated January 2027."
   navbar:
     left:
       - {href: index.qmd, text: Home}

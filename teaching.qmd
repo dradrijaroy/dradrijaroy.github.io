@@ -1,5 +1,8 @@
 ---
 title: "Teaching"
+description-meta: "Courses, mentorship and workshops of Dr. Adrija Roy."
 ---
 
+::: {.terms}
 {{< include _generated/teaching.md >}}
+:::

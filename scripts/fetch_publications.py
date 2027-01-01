@@ -47,13 +47,17 @@ def merge(orcid: list[dict], cv: list[dict]) -> list[dict]:
     return out
 
 
+def latest(records: list[dict], n: int) -> list[dict]:
+    return sorted((r for r in records if r["year"]), key=lambda r: -r["year"])[:n]
+
+
 def render_publications(records: list[dict]) -> str:
     years = sorted({r["year"] for r in records}, key=lambda y: (y is None, -(y or 0)))
     blocks = []
     for year in years:
         lines = [f"## {year or 'Year not listed'}", ""]
         for r in sorted((r for r in records if r["year"] == year), key=lambda r: r["title"]):
-            parts = [r["authors"].rstrip("."), r["title"].rstrip(".?!") + (r["title"][-1] if r["title"][-1] in "?!" else ""),
+            parts = [re.sub(r"\bRoy A\b", "**Roy A**", r["authors"]).rstrip("."), r["title"].rstrip(".?!") + (r["title"][-1] if r["title"][-1] in "?!" else ""),
                      f"*{r['venue']}*" if r["venue"] else ""]
             line = "- " + ". ".join(p for p in parts if p).replace("?.", "?") + "."
             if r["doi"]:
