@@ -1,0 +1,57 @@
+---
+title: "Dr. Adrija Roy"
+subtitle: "Curriculum vitae"
+format:
+  typst:
+    output-file: Adrija_Roy_CV.pdf
+    papersize: a4
+---
+
+{{< include _generated/profile.md >}}
+
+Publications: <https://dradrijaroy.github.io/publications.html>
+
+## Education
+
+{{< include _generated/education.md >}}
+
+## Positions
+
+{{< include _generated/posts.md >}}
+
+## Fellowship
+
+{{< include _generated/fellowship.md >}}
+
+## Research projects
+
+{{< include _generated/projects.md >}}
+
+## Teaching
+
+{{< include _generated/teaching.md >}}
+
+## Training
+
+{{< include _generated/training.md >}}
+
+## Distinctions
+
+{{< include _generated/distinctions.md >}}
+
+## Memberships
+
+{{< include _generated/memberships.md >}}
+
+## Skills
+
+{{< include _generated/skills.md >}}
+
+## Languages
+
+{{< include _generated/languages.md >}}
+
+## Contact and profiles
+
+{{< include _generated/links.md >}}
+

@@ -1,0 +1,12 @@
+_site/
+.quarto/
+_generated/
+__pycache__/
+.superpowers/
+*.pdf
+
+/.quarto/
+**/*.quarto_ipynb
+data/publications_check.md
+.private_words
+.pytest_cache/

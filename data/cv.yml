@@ -1,0 +1,79 @@
+# Public facts only. Source: CV dated 27 November 2026. Never add private details.
+profile:
+  - Dr. Adrija Roy is a physician, teacher and researcher in community medicine and public health. She is Assistant Professor, Digital Health, at the PHFI Institute of Public Health Sciences (Deemed to be University), Hyderabad.
+  - She holds an MBBS and an MD in Community Medicine, and received the Chancellor's Gold Medal for her MD. She is pursuing a PhD at SCTIMST on the implementation of digital public health interventions in underserved tribal communities.
+  - Her work covers health policy analysis, digital health interventions and their implementation, digital health governance and health systems strengthening.
+interests:
+  - Health policy and systems research (HPSR)
+  - Digital public health
+  - Maternal and child health
+  - Implementation of digital health interventions and policies
+  - Health policy analysis
+  - Epidemiology and biostatistics
+  - Health technology assessment
+education:
+  - {degree: "PhD (part-time), Health Sciences / Digital Public Health", place: "Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST), Trivandrum", years: "2022 to present", note: "Thesis: Digital Public Health Interventions, Navigating Implementation Challenges in Underserved Areas of Andhra Pradesh"}
+  - {degree: "MD, Community Medicine", place: "Kalinga Institute of Medical Sciences, KIIT University, Bhubaneswar", years: "2015 to 2018", note: "Chancellor's Gold Medal"}
+  - {degree: "MBBS", place: "M.G.M. Medical College and L.S.K. Hospital, Kishanganj", years: "2008 to 2013", note: "Honours in Physiology, Biochemistry, Pathology and ENT"}
+posts:
+  - {role: "Assistant Professor, Digital Health", place: "PHFI Institute of Public Health Sciences (Deemed to be University), Hyderabad", years: "Nov 2026 to present"}
+  - {role: "Assistant Professor, Community Medicine", place: "RVM Institute of Medical Sciences and Research, Hyderabad", years: "Jun 2025 to Oct 2026"}
+  - {role: "Assistant Professor, Community Medicine", place: "Apollo Institute of Medical Sciences and Research, Hyderabad", years: "Feb 2024 to May 2025"}
+  - {role: "Research Officer, Regional Resource Centre for Health Technology Assessment, AMCHSS", place: "SCTIMST, Trivandrum", years: "Feb 2022 to Feb 2024"}
+  - {role: "Assistant Professor, Community Medicine", place: "Jagannath Gupta Institute of Medical Sciences and Hospital, Kolkata", years: "May 2021 to Feb 2022"}
+  - {role: "Observer, Mobile Telemedicine System for Wayanad", place: "AMCHSS, SCTIMST, Trivandrum", years: "Aug 2021 to Nov 2021"}
+  - {role: "Scientist B, National Heart Failure Registry", place: "SCTIMST, Trivandrum", years: "Nov 2020 to Apr 2021"}
+  - {role: "Senior Resident, Community and Family Medicine", place: "AIIMS Bhubaneswar", years: "Mar 2019 to Aug 2020"}
+  - {role: "Senior Resident, Community and Family Medicine", place: "AIIMS Bhopal", years: "Aug 2018 to Mar 2019"}
+  - {role: "Postgraduate Student cum Tutor", place: "Kalinga Institute of Medical Sciences, Bhubaneswar", years: "May 2015 to May 2019"}
+  - {role: "Junior Resident, Obstetrics and Gynaecology", place: "College of Medicine and JNM Hospital, Kalyani", years: "Dec 2014 to May 2015"}
+  - {role: "Medical Officer (Wards)", place: "Medica Superspeciality Hospital, Kolkata", years: "Mar 2014 to May 2014"}
+  - {role: "Intern", place: "MGM Medical College and LSK Hospital, Kishanganj", years: "Mar 2013 to Mar 2014"}
+training:
+  - {name: "Health Systems Strengthening Program (curriculum by Harvard T.H. Chan School of Public Health)", place: "PHFI", years: "Oct 2025 to May 2026 (certificate awaited)"}
+  - {name: "Post Graduate Certificate Course in Infectious Disease Modelling", place: "AIIMS Nagpur", years: "Jul to Sep 2024"}
+  - {name: "ePost Graduate Program in Health Economics, Health Care Financing and Policy", place: "PHFI", years: "2023"}
+  - {name: "Introduction to R for Data Analysis Workshop", place: "AMCHSS, SCTIMST", years: "2022"}
+  - {name: "Diploma in Community Mental Health", place: "NIMHANS", years: "2020"}
+distinctions:
+  - Chancellor's Gold Medal (MD)
+  - MBBS honours in Physiology, Biochemistry, Pathology and ENT
+  - HPSR India Fellow (2023 to 2026)
+  - Senior Collaborator, Global Burden of Disease (GBD) Study Collaborator Network
+  - Resource person for national and international workshops
+fellowship:
+  - {name: "Health Policy and Systems Research India Fellowship", place: "Health Systems Transformation Platform (HSTP)", years: "2023 to 2026", focus: "Digital Health in Tribal India: Understanding the Operational Dynamics, Challenges, and Adaptations of the Poshan Tracker for Childhood Malnutrition in ITDA Rampachodavaram, Andhra Pradesh"}
+projects:
+  - {title: "Digital Health in Tribal India: Poshan Tracker implementation study", role: "HPSR Fellow", funder: "HSTP", status: "Ongoing"}
+  - {title: "Bridging the Digital Divide: digital health literacy of ASHAs, AWWs and ANMs in Telangana", role: "Faculty Guide (ICMR-STS)", funder: "ICMR / DHR", status: "Report stage"}
+  - {title: "Screen time, body image and eating behaviours among medical students in Telangana", role: "Faculty Guide (ICMR-STS)", funder: "ICMR / DHR", status: "Completed"}
+  - {title: "PMBJP financial risk protection study", role: "Research Officer", funder: "Department of Health Research", status: "Completed"}
+  - {title: "Cost of infertility diagnosis and management, including IVF", role: "Research Officer", funder: "ICMR-NIRRCH", status: "Completed"}
+  - {title: "Health technology assessment of the mobile telemedicine system, Wayanad", role: "Research Officer", funder: "SCTIMST", status: "Completed"}
+  - {title: "Health technology assessment of the COPD control programme (SWAAS)", role: "Research Officer", funder: "SCTIMST", status: "Completed"}
+  - {title: "Pneumococcal conjugate vaccine evaluation", role: "Research Officer", funder: "UTFORSK, DMGtAsia", status: "Completed"}
+  - {title: "National Heart Failure Registry", role: "Scientist B", funder: "SCTIMST", status: "Completed"}
+teaching:
+  - {area: "Undergraduate", detail: "Community medicine, epidemiology, biostatistics, public health, research methodology, disease surveillance, epidemiology of non-communicable and infectious diseases"}
+  - {area: "Postgraduate", detail: "Epidemiology, biostatistics, research design, dissertation methodology, critical appraisal, infectious disease modelling, health policy, health policy and systems research, digital health policy"}
+  - {area: "Curriculum development", detail: "Course developer and instructor, Digital Health Policy for Low- and Middle-Income Countries (DMGtAsia, led by the University of Oslo)"}
+  - {area: "Student mentorship", detail: "Faculty guide for ICMR-STS projects and MBBS research projects"}
+  - {area: "Workshops", detail: "R for HTA, HTAIn, UTFORSK and JIBAN SAMPARK training of trainers"}
+  - {area: "Collaborating institutions", detail: "University of Oslo, HISP India, PGIMER, JNU, SCTIMST"}
+memberships:
+  - Indian Association of Preventive and Social Medicine (IAPSM), Life Member
+  - Indian Public Health Association (IPHA), Life Member
+  - Epidemiology Foundation of India (EFI), Member
+  - Health Systems Global, Member (EV4GH and SHAPES thematic working groups)
+skills:
+  - {area: "Statistical software", detail: "Epi Info, SPSS, R"}
+  - {area: "Qualitative research", detail: "Taguette, framework analysis, thematic analysis"}
+  - {area: "Epidemiology and biostatistics", detail: "Study design, sample size estimation, infectious disease modelling, disease surveillance"}
+  - {area: "Health policy and systems", detail: "Policy analysis, health systems strengthening, implementation research, digital health policy"}
+  - {area: "Health technology assessment", detail: "Economic evaluation, cost-effectiveness analysis, HTA for complex interventions"}
+languages: [English, Bengali, Hindi, Odia, Telugu]
+links:
+  - {label: "Email", url: "mailto:adrija.r@phfiiphs.ac.in", text: "adrija.r@phfiiphs.ac.in"}
+  - {label: "ORCID", url: "https://orcid.org/0000-0002-2351-6259", text: "0000-0002-2351-6259"}
+  - {label: "Google Scholar", url: "https://scholar.google.com/citations?user=gZdYGaYAAAAJ&hl=en", text: "scholar.google.com/citations?user=gZdYGaYAAAAJ"}
+  - {label: "ResearchGate", url: "https://www.researchgate.net/profile/Adrija_Roy4", text: "researchgate.net/profile/Adrija_Roy4"}

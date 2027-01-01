@@ -1,0 +1,18 @@
+---
+title: "Dr. Adrija Roy"
+subtitle: "Assistant Professor, Digital Health, PHFI Institute of Public Health Sciences, Hyderabad"
+pagetitle: "Dr. Adrija Roy"
+---
+
+![](images/photo.jpg){.profile-photo fig-alt="Portrait of Dr. Adrija Roy"}
+
+{{< include _generated/profile.md >}}
+
+## Research interests
+
+{{< include _generated/interests.md >}}
+
+## Contact and profiles
+
+{{< include _generated/links.md >}}
+

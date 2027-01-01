@@ -1,0 +1,21 @@
+project:
+  type: website
+  pre-render: python scripts/build_pages.py
+  render: ["*.qmd"]
+  resources: [images]
+website:
+  title: "Dr. Adrija Roy"
+  search: false
+  navbar:
+    left:
+      - {href: index.qmd, text: Home}
+      - {href: research.qmd, text: Research}
+      - {href: publications.qmd, text: Publications}
+      - {href: teaching.qmd, text: Teaching}
+      - {href: cv.qmd, text: CV}
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lang: en

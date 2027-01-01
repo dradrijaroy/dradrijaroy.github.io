@@ -1,0 +1,6 @@
+.profile-photo { max-width: 200px; height: auto; border-radius: 8px; }
+/* long web addresses must wrap on phones */
+main a { overflow-wrap: anywhere; }
+/* button text contrast of at least 4.5:1 */
+.btn-primary { background-color: #1a5fb4; border-color: #1a5fb4; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
